@@ -5,13 +5,13 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "teams": {
   "ATL": {
-   "last10": 19.6,
-   "season": 19.541,
-   "games_this_season": 183,
-   "last_game": "2026-12-02"
+   "last10": 19.7,
+   "season": 19.538,
+   "games_this_season": 184,
+   "last_game": "2026-12-04"
   },
   "BKN": {
    "last10": 23.7,
@@ -44,10 +44,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-03"
   },
   "DAL": {
-   "last10": 19.8,
-   "season": 18.429,
-   "games_this_season": 184,
-   "last_game": "2026-12-02"
+   "last10": 19.9,
+   "season": 18.459,
+   "games_this_season": 185,
+   "last_game": "2026-12-04"
   },
   "DEN": {
    "last10": 20.3,
@@ -140,10 +140,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-02"
   },
   "PHI": {
-   "last10": 18.5,
-   "season": 19.658,
-   "games_this_season": 187,
-   "last_game": "2026-12-02"
+   "last10": 17.9,
+   "season": 19.649,
+   "games_this_season": 188,
+   "last_game": "2026-12-04"
   },
   "PHX": {
    "last10": 19.9,
@@ -164,10 +164,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-02"
   },
   "SAN": {
-   "last10": 16.5,
-   "season": 17.843,
-   "games_this_season": 185,
-   "last_game": "2026-12-02"
+   "last10": 17.0,
+   "season": 17.839,
+   "games_this_season": 186,
+   "last_game": "2026-12-04"
   },
   "TOR": {
    "last10": 23.8,
