@@ -5,7 +5,7 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "teams": {
   "ATL": {
    "last10": 19.0,
@@ -38,10 +38,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-14"
   },
   "CLE": {
-   "last10": 22.3,
-   "season": 19.255,
-   "games_this_season": 188,
-   "last_game": "2026-12-12"
+   "last10": 22.2,
+   "season": 19.286,
+   "games_this_season": 189,
+   "last_game": "2026-12-15"
   },
   "DAL": {
    "last10": 20.0,
@@ -50,10 +50,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-14"
   },
   "DEN": {
-   "last10": 20.0,
-   "season": 18.492,
-   "games_this_season": 187,
-   "last_game": "2026-12-12"
+   "last10": 20.4,
+   "season": 18.548,
+   "games_this_season": 188,
+   "last_game": "2026-12-15"
   },
   "DET": {
    "last10": 20.5,
@@ -86,10 +86,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-13"
   },
   "LAL": {
-   "last10": 19.6,
-   "season": 18.435,
-   "games_this_season": 186,
-   "last_game": "2026-12-10"
+   "last10": 19.4,
+   "season": 18.433,
+   "games_this_season": 187,
+   "last_game": "2026-12-14"
   },
   "MEM": {
    "last10": 22.5,
@@ -117,9 +117,9 @@ window.TEAM_FOULS_DATA = {
   },
   "NOP": {
    "last10": 22.1,
-   "season": 19.725,
-   "games_this_season": 189,
-   "last_game": "2026-12-13"
+   "season": 19.732,
+   "games_this_season": 190,
+   "last_game": "2026-12-14"
   },
   "NYK": {
    "last10": 23.0,
@@ -152,10 +152,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-14"
   },
   "POR": {
-   "last10": 19.2,
-   "season": 19.72,
-   "games_this_season": 189,
-   "last_game": "2026-12-12"
+   "last10": 21.2,
+   "season": 19.779,
+   "games_this_season": 190,
+   "last_game": "2026-12-15"
   },
   "SAC": {
    "last10": 22.0,
@@ -164,10 +164,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-13"
   },
   "SAN": {
-   "last10": 17.5,
-   "season": 17.835,
-   "games_this_season": 188,
-   "last_game": "2026-12-13"
+   "last10": 17.9,
+   "season": 17.857,
+   "games_this_season": 189,
+   "last_game": "2026-12-15"
   },
   "TOR": {
    "last10": 24.4,
