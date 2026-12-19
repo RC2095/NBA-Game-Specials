@@ -5,13 +5,13 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "teams": {
   "ATL": {
-   "last10": 19.0,
-   "season": 19.535,
-   "games_this_season": 187,
-   "last_game": "2026-12-14"
+   "last10": 19.1,
+   "season": 19.537,
+   "games_this_season": 188,
+   "last_game": "2026-12-17"
   },
   "BKN": {
    "last10": 23.4,
@@ -44,16 +44,16 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-16"
   },
   "DAL": {
-   "last10": 20.1,
-   "season": 18.473,
-   "games_this_season": 188,
-   "last_game": "2026-12-16"
+   "last10": 20.3,
+   "season": 18.487,
+   "games_this_season": 189,
+   "last_game": "2026-12-17"
   },
   "DEN": {
-   "last10": 20.4,
-   "season": 18.548,
-   "games_this_season": 188,
-   "last_game": "2026-12-15"
+   "last10": 20.5,
+   "season": 18.582,
+   "games_this_season": 189,
+   "last_game": "2026-12-17"
   },
   "DET": {
    "last10": 20.4,
@@ -74,10 +74,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-16"
   },
   "IND": {
-   "last10": 18.3,
-   "season": 19.711,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 17.5,
+   "season": 19.691,
+   "games_this_season": 191,
+   "last_game": "2026-12-17"
   },
   "LAC": {
    "last10": 20.5,
@@ -140,10 +140,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-16"
   },
   "PHI": {
-   "last10": 17.3,
-   "season": 19.586,
-   "games_this_season": 191,
-   "last_game": "2026-12-14"
+   "last10": 17.1,
+   "season": 19.568,
+   "games_this_season": 192,
+   "last_game": "2026-12-17"
   },
   "PHX": {
    "last10": 20.8,
@@ -152,10 +152,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-16"
   },
   "POR": {
-   "last10": 21.2,
-   "season": 19.779,
-   "games_this_season": 190,
-   "last_game": "2026-12-15"
+   "last10": 21.8,
+   "season": 19.796,
+   "games_this_season": 191,
+   "last_game": "2026-12-17"
   },
   "SAC": {
    "last10": 23.1,
