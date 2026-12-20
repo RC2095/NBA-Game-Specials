@@ -5,7 +5,7 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "teams": {
   "ATL": {
    "last10": 19.1,
@@ -14,34 +14,34 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "BKN": {
-   "last10": 23.4,
-   "season": 21.421,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 24.1,
+   "season": 21.429,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "BOS": {
-   "last10": 19.9,
-   "season": 17.979,
-   "games_this_season": 191,
-   "last_game": "2026-12-16"
+   "last10": 20.3,
+   "season": 18.031,
+   "games_this_season": 192,
+   "last_game": "2026-12-18"
   },
   "CHA": {
-   "last10": 19.6,
-   "season": 19.118,
-   "games_this_season": 187,
-   "last_game": "2026-12-16"
+   "last10": 20.1,
+   "season": 19.144,
+   "games_this_season": 188,
+   "last_game": "2026-12-18"
   },
   "CHI": {
-   "last10": 20.0,
-   "season": 18.832,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 19.7,
+   "season": 18.838,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "CLE": {
-   "last10": 21.9,
-   "season": 19.289,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 22.3,
+   "season": 19.304,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "DAL": {
    "last10": 20.3,
@@ -56,22 +56,22 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "DET": {
-   "last10": 20.4,
-   "season": 21.405,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 21.2,
+   "season": 21.424,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "GSW": {
-   "last10": 19.8,
-   "season": 19.616,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 20.2,
+   "season": 19.639,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "HOU": {
-   "last10": 18.6,
-   "season": 18.758,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 19.3,
+   "season": 18.785,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "IND": {
    "last10": 17.5,
@@ -80,64 +80,64 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "LAC": {
-   "last10": 20.5,
-   "season": 19.0,
-   "games_this_season": 188,
-   "last_game": "2026-12-16"
+   "last10": 20.9,
+   "season": 19.037,
+   "games_this_season": 189,
+   "last_game": "2026-12-18"
   },
   "LAL": {
-   "last10": 19.6,
-   "season": 18.447,
-   "games_this_season": 188,
-   "last_game": "2026-12-16"
+   "last10": 19.7,
+   "season": 18.439,
+   "games_this_season": 189,
+   "last_game": "2026-12-18"
   },
   "MEM": {
-   "last10": 22.6,
-   "season": 20.979,
-   "games_this_season": 192,
-   "last_game": "2026-12-16"
+   "last10": 22.4,
+   "season": 20.984,
+   "games_this_season": 193,
+   "last_game": "2026-12-18"
   },
   "MIA": {
-   "last10": 19.0,
-   "season": 17.637,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 19.3,
+   "season": 17.634,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "MIL": {
-   "last10": 20.2,
-   "season": 19.356,
-   "games_this_season": 191,
-   "last_game": "2026-12-16"
+   "last10": 20.4,
+   "season": 19.375,
+   "games_this_season": 192,
+   "last_game": "2026-12-18"
   },
   "MIN": {
-   "last10": 21.5,
-   "season": 19.974,
-   "games_this_season": 192,
-   "last_game": "2026-12-16"
+   "last10": 21.9,
+   "season": 19.99,
+   "games_this_season": 193,
+   "last_game": "2026-12-18"
   },
   "NOP": {
-   "last10": 22.9,
-   "season": 19.759,
-   "games_this_season": 191,
-   "last_game": "2026-12-16"
+   "last10": 22.7,
+   "season": 19.771,
+   "games_this_season": 192,
+   "last_game": "2026-12-18"
   },
   "NYK": {
-   "last10": 22.2,
-   "season": 18.979,
-   "games_this_season": 191,
-   "last_game": "2026-12-16"
+   "last10": 22.1,
+   "season": 18.995,
+   "games_this_season": 192,
+   "last_game": "2026-12-18"
   },
   "OKC": {
    "last10": 19.4,
-   "season": 19.394,
-   "games_this_season": 188,
-   "last_game": "2026-12-16"
+   "season": 19.381,
+   "games_this_season": 189,
+   "last_game": "2026-12-18"
   },
   "ORL": {
-   "last10": 22.1,
-   "season": 20.803,
-   "games_this_season": 188,
-   "last_game": "2026-12-16"
+   "last10": 22.5,
+   "season": 20.804,
+   "games_this_season": 189,
+   "last_game": "2026-12-18"
   },
   "PHI": {
    "last10": 17.1,
@@ -146,10 +146,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "PHX": {
-   "last10": 20.8,
-   "season": 19.54,
-   "games_this_season": 189,
-   "last_game": "2026-12-16"
+   "last10": 19.7,
+   "season": 19.5,
+   "games_this_season": 190,
+   "last_game": "2026-12-18"
   },
   "POR": {
    "last10": 21.8,
@@ -158,34 +158,34 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "SAC": {
-   "last10": 23.1,
-   "season": 19.725,
-   "games_this_season": 189,
-   "last_game": "2026-12-16"
+   "last10": 23.4,
+   "season": 19.758,
+   "games_this_season": 190,
+   "last_game": "2026-12-18"
   },
   "SAN": {
-   "last10": 18.7,
-   "season": 17.879,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 18.4,
+   "season": 17.874,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "TOR": {
-   "last10": 23.9,
-   "season": 21.489,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 22.8,
+   "season": 21.44,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   },
   "UTA": {
-   "last10": 22.8,
-   "season": 20.45,
-   "games_this_season": 191,
-   "last_game": "2026-12-16"
+   "last10": 22.1,
+   "season": 20.438,
+   "games_this_season": 192,
+   "last_game": "2026-12-18"
   },
   "WAS": {
-   "last10": 20.7,
-   "season": 20.574,
-   "games_this_season": 190,
-   "last_game": "2026-12-16"
+   "last10": 21.0,
+   "season": 20.571,
+   "games_this_season": 191,
+   "last_game": "2026-12-18"
   }
  }
 };
