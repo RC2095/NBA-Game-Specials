@@ -5,13 +5,13 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "teams": {
   "ATL": {
    "last10": 19.1,
-   "season": 19.537,
-   "games_this_season": 188,
-   "last_game": "2026-12-17"
+   "season": 19.513,
+   "games_this_season": 189,
+   "last_game": "2026-12-19"
   },
   "BKN": {
    "last10": 24.1,
@@ -26,16 +26,16 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "CHA": {
-   "last10": 20.1,
-   "season": 19.144,
-   "games_this_season": 188,
-   "last_game": "2026-12-18"
+   "last10": 20.4,
+   "season": 19.159,
+   "games_this_season": 189,
+   "last_game": "2026-12-19"
   },
   "CHI": {
-   "last10": 19.7,
-   "season": 18.838,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 20.1,
+   "season": 18.865,
+   "games_this_season": 192,
+   "last_game": "2026-12-19"
   },
   "CLE": {
    "last10": 22.3,
@@ -45,15 +45,15 @@ window.TEAM_FOULS_DATA = {
   },
   "DAL": {
    "last10": 20.3,
-   "season": 18.487,
-   "games_this_season": 189,
-   "last_game": "2026-12-17"
+   "season": 18.489,
+   "games_this_season": 190,
+   "last_game": "2026-12-19"
   },
   "DEN": {
-   "last10": 20.5,
-   "season": 18.582,
-   "games_this_season": 189,
-   "last_game": "2026-12-17"
+   "last10": 21.2,
+   "season": 18.616,
+   "games_this_season": 190,
+   "last_game": "2026-12-19"
   },
   "DET": {
    "last10": 21.2,
@@ -86,10 +86,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "LAL": {
-   "last10": 19.7,
-   "season": 18.439,
-   "games_this_season": 189,
-   "last_game": "2026-12-18"
+   "last10": 20.0,
+   "season": 18.474,
+   "games_this_season": 190,
+   "last_game": "2026-12-19"
   },
   "MEM": {
    "last10": 22.4,
@@ -134,10 +134,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "ORL": {
-   "last10": 22.5,
-   "season": 20.804,
-   "games_this_season": 189,
-   "last_game": "2026-12-18"
+   "last10": 22.2,
+   "season": 20.805,
+   "games_this_season": 190,
+   "last_game": "2026-12-19"
   },
   "PHI": {
    "last10": 17.1,
@@ -152,10 +152,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "POR": {
-   "last10": 21.8,
-   "season": 19.796,
-   "games_this_season": 191,
-   "last_game": "2026-12-17"
+   "last10": 21.6,
+   "season": 19.781,
+   "games_this_season": 192,
+   "last_game": "2026-12-19"
   },
   "SAC": {
    "last10": 23.4,
