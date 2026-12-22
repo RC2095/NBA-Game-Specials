@@ -5,25 +5,25 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "teams": {
   "ATL": {
-   "last10": 19.1,
-   "season": 19.513,
-   "games_this_season": 189,
-   "last_game": "2026-12-19"
+   "last10": 20.1,
+   "season": 19.558,
+   "games_this_season": 190,
+   "last_game": "2026-12-20"
   },
   "BKN": {
-   "last10": 24.1,
-   "season": 21.429,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 23.4,
+   "season": 21.443,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "BOS": {
-   "last10": 20.3,
+   "last10": 20.2,
    "season": 18.031,
-   "games_this_season": 192,
-   "last_game": "2026-12-18"
+   "games_this_season": 193,
+   "last_game": "2026-12-20"
   },
   "CHA": {
    "last10": 20.4,
@@ -38,10 +38,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-19"
   },
   "CLE": {
-   "last10": 22.3,
-   "season": 19.304,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 22.5,
+   "season": 19.312,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "DAL": {
    "last10": 20.3,
@@ -56,34 +56,34 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-19"
   },
   "DET": {
-   "last10": 21.2,
-   "season": 21.424,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 21.7,
+   "season": 21.432,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "GSW": {
-   "last10": 20.2,
-   "season": 19.639,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 19.5,
+   "season": 19.62,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "HOU": {
-   "last10": 19.3,
-   "season": 18.785,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 19.4,
+   "season": 18.812,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "IND": {
-   "last10": 17.5,
-   "season": 19.691,
-   "games_this_season": 191,
-   "last_game": "2026-12-17"
+   "last10": 17.3,
+   "season": 19.667,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "LAC": {
-   "last10": 20.9,
+   "last10": 21.1,
    "season": 19.037,
-   "games_this_season": 189,
-   "last_game": "2026-12-18"
+   "games_this_season": 190,
+   "last_game": "2026-12-20"
   },
   "LAL": {
    "last10": 20.0,
@@ -92,22 +92,22 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-19"
   },
   "MEM": {
-   "last10": 22.4,
-   "season": 20.984,
-   "games_this_season": 193,
-   "last_game": "2026-12-18"
+   "last10": 22.3,
+   "season": 20.969,
+   "games_this_season": 194,
+   "last_game": "2026-12-20"
   },
   "MIA": {
-   "last10": 19.3,
-   "season": 17.634,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 18.1,
+   "season": 17.599,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "MIL": {
    "last10": 20.4,
-   "season": 19.375,
-   "games_this_season": 192,
-   "last_game": "2026-12-18"
+   "season": 19.383,
+   "games_this_season": 193,
+   "last_game": "2026-12-20"
   },
   "MIN": {
    "last10": 21.9,
@@ -116,10 +116,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "NOP": {
-   "last10": 22.7,
-   "season": 19.771,
-   "games_this_season": 192,
-   "last_game": "2026-12-18"
+   "last10": 23.2,
+   "season": 19.782,
+   "games_this_season": 193,
+   "last_game": "2026-12-20"
   },
   "NYK": {
    "last10": 22.1,
@@ -128,10 +128,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-18"
   },
   "OKC": {
-   "last10": 19.4,
-   "season": 19.381,
-   "games_this_season": 189,
-   "last_game": "2026-12-18"
+   "last10": 19.2,
+   "season": 19.374,
+   "games_this_season": 190,
+   "last_game": "2026-12-20"
   },
   "ORL": {
    "last10": 22.2,
@@ -146,10 +146,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-17"
   },
   "PHX": {
-   "last10": 19.7,
-   "season": 19.5,
-   "games_this_season": 190,
-   "last_game": "2026-12-18"
+   "last10": 19.5,
+   "season": 19.482,
+   "games_this_season": 191,
+   "last_game": "2026-12-20"
   },
   "POR": {
    "last10": 21.6,
@@ -158,34 +158,34 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-19"
   },
   "SAC": {
-   "last10": 23.4,
-   "season": 19.758,
-   "games_this_season": 190,
-   "last_game": "2026-12-18"
+   "last10": 23.7,
+   "season": 19.796,
+   "games_this_season": 191,
+   "last_game": "2026-12-20"
   },
   "SAN": {
    "last10": 18.4,
-   "season": 17.874,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "season": 17.875,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "TOR": {
-   "last10": 22.8,
-   "season": 21.44,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 22.4,
+   "season": 21.432,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   },
   "UTA": {
-   "last10": 22.1,
-   "season": 20.438,
-   "games_this_season": 192,
-   "last_game": "2026-12-18"
+   "last10": 22.2,
+   "season": 20.446,
+   "games_this_season": 193,
+   "last_game": "2026-12-20"
   },
   "WAS": {
-   "last10": 21.0,
-   "season": 20.571,
-   "games_this_season": 191,
-   "last_game": "2026-12-18"
+   "last10": 20.6,
+   "season": 20.562,
+   "games_this_season": 192,
+   "last_game": "2026-12-20"
   }
  }
 };
