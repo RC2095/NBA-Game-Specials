@@ -5,7 +5,7 @@
 // regular season), so with these files it averages every game since 2024-25.
 // Data pasted into the page's "Team data" box overrides this for that browser.
 window.TEAM_FOULS_DATA = {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "teams": {
   "ATL": {
    "last10": 20.1,
@@ -44,10 +44,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-21"
   },
   "DAL": {
-   "last10": 20.3,
-   "season": 18.489,
-   "games_this_season": 190,
-   "last_game": "2026-12-19"
+   "last10": 19.8,
+   "season": 18.455,
+   "games_this_season": 191,
+   "last_game": "2026-12-22"
   },
   "DEN": {
    "last10": 21.5,
@@ -56,16 +56,16 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-21"
   },
   "DET": {
-   "last10": 21.7,
-   "season": 21.432,
-   "games_this_season": 192,
-   "last_game": "2026-12-20"
+   "last10": 21.5,
+   "season": 21.415,
+   "games_this_season": 193,
+   "last_game": "2026-12-22"
   },
   "GSW": {
-   "last10": 19.5,
-   "season": 19.62,
-   "games_this_season": 192,
-   "last_game": "2026-12-20"
+   "last10": 19.2,
+   "season": 19.617,
+   "games_this_season": 193,
+   "last_game": "2026-12-22"
   },
   "HOU": {
    "last10": 19.4,
@@ -128,10 +128,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-21"
   },
   "OKC": {
-   "last10": 19.2,
-   "season": 19.374,
-   "games_this_season": 190,
-   "last_game": "2026-12-20"
+   "last10": 18.7,
+   "season": 19.356,
+   "games_this_season": 191,
+   "last_game": "2026-12-22"
   },
   "ORL": {
    "last10": 22.0,
@@ -170,10 +170,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-21"
   },
   "TOR": {
-   "last10": 22.4,
-   "season": 21.432,
-   "games_this_season": 192,
-   "last_game": "2026-12-20"
+   "last10": 22.1,
+   "season": 21.425,
+   "games_this_season": 193,
+   "last_game": "2026-12-22"
   },
   "UTA": {
    "last10": 22.2,
@@ -182,10 +182,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-20"
   },
   "WAS": {
-   "last10": 20.6,
-   "season": 20.562,
-   "games_this_season": 192,
-   "last_game": "2026-12-20"
+   "last10": 21.2,
+   "season": 20.575,
+   "games_this_season": 193,
+   "last_game": "2026-12-22"
   }
  }
 };
