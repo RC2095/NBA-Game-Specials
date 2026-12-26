@@ -62,10 +62,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-23"
   },
   "GSW": {
-   "last10": 19.2,
-   "season": 19.617,
-   "games_this_season": 193,
-   "last_game": "2026-12-22"
+   "last10": 20.3,
+   "season": 19.619,
+   "games_this_season": 194,
+   "last_game": "2026-12-23"
   },
   "HOU": {
    "last10": 19.8,
@@ -80,10 +80,10 @@ window.TEAM_FOULS_DATA = {
    "last_game": "2026-12-23"
   },
   "LAC": {
-   "last10": 21.5,
-   "season": 19.063,
-   "games_this_season": 191,
-   "last_game": "2026-12-21"
+   "last10": 22.5,
+   "season": 19.073,
+   "games_this_season": 192,
+   "last_game": "2026-12-23"
   },
   "LAL": {
    "last10": 20.8,
